@@ -1,0 +1,43 @@
+body {
+    text-align: center;
+}
+
+.container {
+    display: flex;              /* Enable flexbox */
+    justify-content: space-between; /* Distribute items across main axis */
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .box {
+    padding: 10px;
+    border: 5px solid black;
+    border-radius:10%;
+    height: 200px;
+    width: 200px;
+    margin: 1rem;
+  }
+
+  .line {
+    display: flex;
+  }
+
+  .red {
+      background: #d95980;
+  }
+
+  .yellow  {
+      background: #f99b45;
+  }
+
+  .blue {
+      background: #819ff9;
+  }
+
+  .green {
+      background: #63aac0;
+  }
+
+  .white {
+      background: white;
+  }
